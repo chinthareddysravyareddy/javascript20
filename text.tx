@@ -19,3 +19,8 @@ Initialization the repository here
    - commit always creates a new version(commit id)
 > git log
    - show all the commits
+> git log --all --oneline
+   - show all the commits in one line
+git branch -M main
+git remote add origin repository link
+git push -u origin main
