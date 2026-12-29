@@ -1,0 +1,21 @@
+VCS-version control sysytem 
+ - track the source code
+
+ "git" completely works using commands(no GUL) it Cli(command line Interface) 
+ "Github" is used for storing the data (cloud base application/open source)
+ - repository
+   - public:access to all
+   - private:access to user himself
+install "git" on console 
+
+Initialization the repository here
+ >git Init
+    - used to create local repository for vcs
+> git status 
+   - show the branch, commits,tracked and Untracked files
+> git add <filename> / git add .
+   - used to track the files
+> git commit -m "your message"
+   - commit always creates a new version(commit id)
+> git log
+   - show all the commits
